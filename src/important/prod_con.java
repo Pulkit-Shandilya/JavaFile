@@ -40,7 +40,7 @@ public class prod_con {
 
         producer.start();
         consumer.start();
-
+        
         try {
             producer.join();
             consumer.join();
